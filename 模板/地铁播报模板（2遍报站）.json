@@ -1,0 +1,34 @@
+{
+  "templates": {
+    "run": {
+      "zh": "欢迎乘坐北宁地铁{line}。本次列车开往 {dest}，请您为需要帮助的乘客让个座。下一站 {station}{transfer}，下一站 {station}。",
+      "en": "Welcome to take Bayning Metro {line}, this train is bound for  {dest}. The next station is  {station}{transfer}.",
+      "ledZh": "欢迎乘坐北宁地铁{line}。本次列车开往 {dest}，下一站 {station}{transfer}",
+      "ledEn": "Welcome to take Beining Metro {line}. Destination: {dest}, Next station: {station}{transfer}"
+    },
+    "runTerm": {
+      "zh": "欢迎乘坐北宁地铁{line}。本次列车开往 {dest}，请您为需要帮助的乘客让个座。下一站，终点站， {station}{transfer}，请全体乘客准备下车，下一站，终点站， {station}",
+      "en": "Welcome to take Bayning Metro {line}, this train is bound for  {dest}. The next station is the terminal station  {station}{transfer}, all passengers should be ready to get off.",
+      "ledZh": "欢迎乘坐北宁地铁{line}。本次列车开往 {dest}，下一站 终点站 {station}{transfer}",
+      "ledEn": "Welcome to take Bayning Metro {line}. Destination: {dest}, Next station: Terminal station {station}{transfer}"
+    },
+    "arrive": {
+      "zh": "{station} 到了{transfer}，请需要下车的乘客做好准备，{station} 到了。",
+      "en": "We are now at {station}{transfer}{alight}.",
+      "ledZh": "{station} 到了{transfer}",
+      "ledEn": "We are now arriving at {station}{transfer}"
+    },
+    "runLoop": {
+      "zh": "欢迎乘坐北宁地铁{line}。本次列车{loop}运行，请您为需要帮助的乘客让个座。下一站 {station}{transfer}，下一站 {station}。",
+      "en": "Welcome to take Bayning Metro {line}, this train is running on the {loop} loop. The next station is {station}{transfer}.",
+      "ledZh": "欢迎乘坐北宁地铁{line}。本次列车{loop}运行，下一站 {station}{transfer}",
+      "ledEn": "Welcome to take Beining Metro {line}. This train is running on the {loop} loop. Next station: {station}{transfer}"
+    },
+    "arriveTerm": {
+      "zh": "终点站 {station} 到了{transfer}，请全体乘客下车，感谢您乘坐北宁地铁。终点站 {station} 到了",
+      "en": "We are now at the terminal station  {station}{transfer}, all passengers should get off. Thank you for taking Bayning Metro.",
+      "ledZh": "终点站 {station} 到了{transfer}，请全体乘客下车",
+      "ledEn": "We are now at the terminal station, {station}{transfer}. Please alight."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "templates": {
+    "run": {
+      "zh": "本次列车终点站 {dest}，下一站 {station}，开左边门{transfer}，下一站 {station}。列车运行请站稳扶好，注意自身安全。请把爱心专座留给有需要的乘客，文明礼让。请不要饮食。使用电子设备时请勿外放声音。",
+      "en": "Next station is  {station}, doors open on the left. {transfer}.",
+      "ledZh": "本次列车终点站{dest}，下一站{station}，开左边门。",
+      "ledEn": "Next station: {station}, Doors open on the left."
+    },
+    "runTerm": {
+      "zh": "本次列车终点站 {dest}，下一站，终点站， {station}，下一站，终点站， {station}{transfer}。列车运行请站稳扶好，注意自身安全。请把爱心专座留给有需要的乘客，文明礼让。请不要饮食。使用电子设备时请勿外放声音。",
+      "en": "Next station is the terminal station {station}，doors open on the left. {transfer}.",
+      "ledZh": "本次列车终点站{dest}，下一站终点站{station}，开左边门。",
+      "ledEn": "Next station: Terminal station {station}, Doors open on the left."
+    },
+    "arrive": {
+      "zh": "{station} 到了，开左边门，{station} 到了。请注意脚下安全，门灯闪烁时，请勿上下车。",
+      "en": "We are now at {station}, doors open non the left.",
+      "ledZh": "{station} 到了。",
+      "ledEn": "We're now at {station}."
+    },
+    "runLoop": {
+      "zh": "本次列车{loop}运行，下一站 {station}，开左边门{transfer}，下一站 {station}。列车运行请站稳扶好，注意自身安全。请把爱心专座留给有需要的乘客，文明礼让。请不要饮食。使用电子设备时请勿外放声音。",
+      "en": "Next station is  {station}，doors open on the left. {transfer}.",
+      "ledZh": "本次列车{loop}运行，下一站{station}，开左边门。",
+      "ledEn": "Next station: {station}, Doors open on the left."
+    },
+    "arriveTerm": {
+      "zh": "终点站 {station} 到了，开左边门，终点站 {station} 到了。请注意脚下安全，门灯闪烁时，请勿上下车。",
+      "en": "We are now at the terminal station {station}, doors open on the left.",
+      "ledZh": "终点站 {station} 到了。",
+      "ledEn": "We're now at the terminal station {station}"
+    }
+  }
+}

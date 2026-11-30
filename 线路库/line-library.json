@@ -1,0 +1,168 @@
+[
+  {
+    "zh": "2号线",
+    "en": "Line 2",
+    "badge": "2",
+    "color": "#ff0000",
+    "badgeInk": "",
+    "loop": false,
+    "style": "metro",
+    "stations": [
+      {
+        "zh": "望海潭",
+        "en": "Seaview Lake",
+        "say": "",
+        "transfers": []
+      },
+      {
+        "zh": "滨海路",
+        "en": "Binhai Road",
+        "say": "",
+        "transfers": []
+      },
+      {
+        "zh": "新区美术馆",
+        "en": "New District Gallery",
+        "say": "",
+        "transfers": []
+      },
+      {
+        "zh": "宁江外滩",
+        "en": "Ningjiang Bund",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "7号线",
+            "en": "Line 7",
+            "color": "#773dff",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "文渊大道",
+        "en": "Wenyuan Boulevard",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "9号线",
+            "en": "Line 9",
+            "color": "#ff8e24",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "西环路",
+        "en": "Ring Road W.",
+        "say": "Ring Road West",
+        "transfers": [
+          {
+            "zh": "3号线",
+            "en": "Line 3",
+            "color": "#1428d0",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "交通大厦",
+        "en": "Transport Tower",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "4号线",
+            "en": "Line 4",
+            "color": "#eae32a",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "中央桥",
+        "en": "Central Interchange",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "8号线",
+            "en": "Line 8",
+            "color": "#ca38ff",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "宁州街",
+        "en": "Ningzhou Street",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "1号线",
+            "en": "Line 1",
+            "color": "#92d050",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "东方公园",
+        "en": "Oriental Park",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "3号线",
+            "en": "Line 3",
+            "color": "#1428d0",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "市图书馆·人民医院",
+        "en": "City Library - People's Hospital",
+        "say": "",
+        "transfers": [
+          {
+            "zh": "6号线",
+            "en": "Line 6",
+            "color": "#3ceefb",
+            "out": false
+          }
+        ]
+      },
+      {
+        "zh": "滨河欢乐王国",
+        "en": "Binhe Amusement Park",
+        "say": "",
+        "transfers": []
+      },
+      {
+        "zh": "林场",
+        "en": "Woodland",
+        "say": "",
+        "transfers": []
+      },
+      {
+        "zh": "响水湾",
+        "en": "Xiangshui Bay",
+        "say": "Shiang Shui Bay",
+        "transfers": []
+      }
+    ],
+    "notices": [
+      {
+        "zh": "请勿倚靠车门，注意脚下安全。",
+        "en": "Please do not lean on the doors and mind your step."
+      },
+      {
+        "zh": "车厢内请勿饮食，请保持环境整洁。",
+        "en": "No eating or drinking. Please help keep the carriage clean."
+      },
+      {
+        "zh": "请照顾好随行的老人和儿童，注意乘车安全。",
+        "en": "Please take care of children and elderly passengers."
+      }
+    ],
+    "savedAt": 1794575219976
+  }
+]
